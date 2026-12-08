@@ -73,3 +73,5 @@ header {
 @media(max-width: 600px) { .notes-links { width: 90%; grid-template-columns: 1fr; gap: 0; } }
 
 .work-name { display: block; font: 600 0.8rem/1.5 var(--font); color: #436453; letter-spacing: 0; }
+
+.teaser-link{display:block;width:fit-content;max-width:100%;margin-top:.75rem}.teaser-link img{display:block;max-width:100%;width:auto;max-height:240px;height:auto;object-fit:contain;object-position:left center}
