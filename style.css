@@ -84,3 +84,5 @@ header {
   .paper-year .teaser-link { width:76px; height:49px; }
   .paper-year span { font-size:8px; }
 }
+
+.paper .author-role { margin: 2px 0 4px; color: #425f53; font-size: 12px; font-weight: 650; line-height: 1.35; }
