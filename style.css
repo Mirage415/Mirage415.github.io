@@ -74,4 +74,13 @@ header {
 
 .work-name { display: block; font: 600 0.8rem/1.5 var(--font); color: #436453; letter-spacing: 0; }
 
-.teaser-link{display:block;width:fit-content;max-width:100%;margin-top:.75rem}.teaser-link img{display:block;max-width:100%;width:auto;max-height:240px;height:auto;object-fit:contain;object-position:left center}
+
+.paper { grid-template-columns: 112px minmax(0,1fr) 22px; column-gap: 18px; }
+.paper-year .teaser-link { display:flex; width:112px; height:72px; align-items:center; justify-content:center; margin-bottom:6px; background:#fff; border:1px solid var(--line); border-radius:4px; }
+.teaser-link img { display:block; width:100%; height:100%; object-fit:contain; }
+@media(max-width:680px){
+  .paper { grid-template-columns: 76px minmax(0,1fr) 12px; column-gap:9px; }
+  .paper-year { grid-column:auto; display:block; }
+  .paper-year .teaser-link { width:76px; height:49px; }
+  .paper-year span { font-size:8px; }
+}
