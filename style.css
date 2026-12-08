@@ -71,3 +71,5 @@ header {
 .note-page h2 { font: 26px Georgia, serif; letter-spacing: -.02em; }
 .note-page a { color: #824421; }
 @media(max-width: 600px) { .notes-links { width: 90%; grid-template-columns: 1fr; gap: 0; } }
+
+.work-name { display: block; font: 600 0.8rem/1.5 var(--font); color: #436453; letter-spacing: 0; }
